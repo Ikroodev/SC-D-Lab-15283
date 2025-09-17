@@ -6,5 +6,6 @@ int main(){
     cout<<"Enter a NO: ";
     cin>>a;
     cout<<"Your is No is: "<<a<<endl;
+    cout<<"Updated code";
     return 0;
 }
